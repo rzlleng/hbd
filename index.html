@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday ❤️</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Welcome Screen -->
+  <section class="welcome-screen" id="welcomeScreen">
+    <div class="overlay"></div>
+
+    <div class="welcome-content">
+      <h1>Happy Birthday 🎂</h1>
+      <p>27.05.1998 ❤️</p>
+
+      <button id="startBtn">กดเพื่อเปิด</button>
+    </div>
+  </section>
+
+  <!-- Main Website -->
+  <main id="mainContent">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <img src="images/vdo1.mp4" class="main-photo">
+
+        <h1>สุขสันต์วันเกิดนะงับบบบ ❤️</h1>
+
+        <div class="typing-box">
+          <span id="typing"></span>
+        </div>
+
+        <button id="musicBtn">🎵 เปิด / ปิด เพลง</button>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline">
+      <h2>ความทรงจำของเรา ✨</h2>
+
+      <div class="timeline-card">
+        <h3>วันแรกที่เจอกัน</h3>
+        <p>
+          วันที่ 23 มกราคม 2568 เค้าทักไปในทินเดอร์เค้าจำด้ายยยยย
+        </p>
+      </div>
+
+      <div class="timeline-card">
+        <h3>วันแรกที่คบกัน</h3>
+        <p>
+		  
+          23 เมษายน 2568 ขอบคุณที่เข้ามาเป็นรอยยิ้มในทุกๆวันนนน ❤️
+        </p>
+      </div>
+
+      <div class="timeline-card">
+        <h3>ทุกช่วงเวลาที่มีเธอ</h3>
+        <p>
+          การมีที่รักอยู่ด้วยเค้ามีความสุขมากๆเลยยย
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+      <h2>รูปของเรา 📸</h2>
+
+      <div class="gallery-grid">
+        <img src="images/photo1.jpg">
+        <img src="images/photo2.jpg">
+        <img src="images/photo3.jpg">
+		<img src="images/photo4.jpg">
+		<img src="images/photo5.jpg">
+		<img src="images/photo6.jpg">
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section class="love-letter">
+      <h2>ข้อความถึงเธอ 💌</h2>
+
+      <div class="letter-box">
+        <p>
+          ขอบคุณที่อยู่ด้วยกันมาตลอดนะ
+          ถึงบางวันจะเหนื่อย จะงอแง จะทะเลาะกันบ้าง จะไม่เข้าใจกันบ้าง
+          แต่ที่รักก็ยังเป็นคนที่สำคัญที่สุดของเค้าเสมอออ ❤️
+        </p>
+
+        <p>
+          สุขสันต์วันเกิดนะคนเก่งของเค้า 🎂💖
+		  ขอบคุณที่เข้ามาเป็นรอยยิ้ม เป็นความสบายใจ และเป็นคนพิเศษในทุกๆวันของเค้า
+		  ขอให้ปีนี้เป็นปีที่เต็มไปด้วยความสุข สุขภาพแข็งแรง สมหวังในทุกเรื่อง และมีเค้าอยู่ข้างๆแบบนี้ไปนานๆเลยนะ 🫶
+		  เค้ารักที่รักมากขึ้นทุกวันเลยนะงับบบบ ✨
+
+        </p>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown-section">
+      <h2>เวลาที่เราอยู่ด้วยกัน ⏳</h2>
+
+      <div id="countdown"></div>
+    </section>
+
+    <!-- Ending -->
+    <section class="ending">
+      <h1>I Love You ❤️</h1>
+      <p>ขอบคุณที่เกิดมาให้เค้าได้รักนะงับบบ
+	  Happy Birthday นะงับบ จุ๊ปๆ❤️</p>
+    </section>
+
+  </main>
+
+  <!-- Audio -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
